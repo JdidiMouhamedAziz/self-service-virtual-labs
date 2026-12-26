@@ -19,6 +19,10 @@ export function useCreateLab() {
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: labService.createLab,
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['quota'] }),
+    onSuccess: () =>
+      Promise.all([
+        queryClient.invalidateQueries({ queryKey: ['quota'] }),
+        queryClient.invalidateQueries({ queryKey: ['labs'] }),
+      ]),
   })
 }
