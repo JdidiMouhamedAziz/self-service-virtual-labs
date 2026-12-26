@@ -15,6 +15,7 @@ const docker = (id: string, categoryId: string, name: string, resources = small)
   categoryId,
   name,
   provider: 'docker',
+  imageName: `mock/${id}`,
   isActive: true,
   resources,
 })

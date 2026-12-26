@@ -9,6 +9,7 @@ export interface LabTemplate {
   categoryId: string
   name: string
   provider: 'docker' | 'proxmox'
+  imageName: string
   /** Not in the dossier model yet, but needed to handle disabled templates. */
   isActive: boolean
   resources: { cpu: number; ramGb: number; storageGb: number }
@@ -48,7 +49,11 @@ export interface LabAccess {
 
 export type LabAction = 'start' | 'stop' | 'restart'
 
+/** A template to create (no id) or update (with id). */
+export type TemplateInput = Omit<LabTemplate, 'id'> & { id?: string }
+
 export interface LabService {
+  saveTemplate(input: TemplateInput): Promise<LabTemplate>
   getCategories(): Promise<LabCategory[]>
   getTemplates(): Promise<LabTemplate[]>
   getQuota(): Promise<QuotaUsage>

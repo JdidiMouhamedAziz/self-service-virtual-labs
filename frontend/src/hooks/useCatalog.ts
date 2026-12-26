@@ -26,3 +26,11 @@ export function useCreateLab() {
       ]),
   })
 }
+
+export function useSaveTemplate() {
+  const queryClient = useQueryClient()
+  return useMutation({
+    mutationFn: labService.saveTemplate,
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['templates'] }),
+  })
+}

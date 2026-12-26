@@ -1,7 +1,9 @@
 import { createBrowserRouter, Navigate } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import ProtectedRoute from './components/auth/ProtectedRoute'
+import RequireRole from './components/auth/RequireRole'
 import AppLayout from './components/layout/AppLayout'
+import TemplatesPage from './pages/admin/TemplatesPage'
 import LoginPage from './pages/auth/LoginPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
 import HistoryPage from './pages/history/HistoryPage'
@@ -12,6 +14,7 @@ import MyLabsPage from './pages/laboratories/MyLabsPage'
 import NotFoundPage from './pages/NotFoundPage'
 import ProfilePage from './pages/profile/ProfilePage'
 import RouteErrorPage from './pages/RouteErrorPage'
+import { catalogManagers } from './utils/permissions'
 
 const router = createBrowserRouter([
   { path: '/login', element: <LoginPage />, errorElement: <RouteErrorPage /> },
@@ -32,6 +35,10 @@ const router = createBrowserRouter([
           { path: 'labs/:labId', element: <LabDetailPage /> },
           { path: 'history', element: <HistoryPage /> },
           { path: 'profile', element: <ProfilePage /> },
+          {
+            element: <RequireRole roles={catalogManagers} />,
+            children: [{ path: 'admin/templates', element: <TemplatesPage /> }],
+          },
           { path: '*', element: <NotFoundPage /> },
         ],
       },

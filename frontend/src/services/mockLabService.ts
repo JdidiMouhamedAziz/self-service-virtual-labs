@@ -1,7 +1,9 @@
 // MOCK SERVICE: nothing is really provisioned.
 import type { Lab, LabService, QuotaUsage } from '../types/lab'
-import { mockCategories, mockLimits, mockTemplates } from './mockLabData'
-import { getMockSessionEmail } from './mockAuthService'
+import { catalogManagers } from '../utils/permissions'
+import { mockCategories, mockLimits } from './mockLabData'
+import { getMockSessionEmail, getMockSessionUser } from './mockAuthService'
+import { readTemplates, writeTemplates } from './mockTemplateStore'
 
 const delay = () => new Promise((resolve) => setTimeout(resolve, 500))
 const storageKey = () => `mock-labs:${getMockSessionEmail()}`
@@ -31,7 +33,24 @@ export const mockLabService: LabService = {
 
   async getTemplates() {
     await delay()
-    return mockTemplates
+    return readTemplates()
+  },
+
+  async saveTemplate(input) {
+    await delay()
+    const user = getMockSessionUser()
+    if (!user || !catalogManagers.includes(user.role)) throw new Error('You cannot manage templates.')
+
+    const templates = readTemplates()
+    const name = input.name.trim()
+    const duplicate = templates.some((item) => item.id !== input.id && item.name.toLowerCase() === name.toLowerCase())
+    if (duplicate) throw new Error('A template with this name already exists.')
+
+    const template = { ...input, name, id: input.id ?? crypto.randomUUID() }
+    writeTemplates(
+      input.id ? templates.map((item) => (item.id === input.id ? template : item)) : [...templates, template],
+    )
+    return template
   },
 
   async getQuota() {
@@ -41,7 +60,7 @@ export const mockLabService: LabService = {
 
   async createLab({ templateId, name }) {
     await delay()
-    const template = mockTemplates.find((item) => item.id === templateId)
+    const template = readTemplates().find((item) => item.id === templateId)
     if (!template?.isActive) throw new Error('This template is not available.')
 
     const labs = readLabs()
@@ -93,7 +112,7 @@ export const mockLabService: LabService = {
   async getAccess(id) {
     await delay()
     const lab = findLab(id)
-    const template = mockTemplates.find((item) => item.id === lab.templateId)
+    const template = readTemplates().find((item) => item.id === lab.templateId)
     const host = 'mock.invalid'
     const fields =
       template?.categoryId === 'database'
