@@ -64,6 +64,14 @@ class User(AbstractBaseUser, PermissionsMixin):
 
     is_active = models.BooleanField(default=True)
     is_staff = models.BooleanField(default=False)
+    managed_by = models.ForeignKey(
+    "self",
+    on_delete=models.SET_NULL,
+    null=True,
+    blank=True,
+    related_name="managed_users",
+    limit_choices_to={"role": "ADMIN"}
+)
 
     objects = UserManager()
 
