@@ -37,9 +37,14 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+<<<<<<< HEAD
 
     # Local apps
     'accounts',
+=======
+    'catalog',
+
+>>>>>>> 816cd71 (catalog models initialisation)
 ]
 
 MIDDLEWARE = [
