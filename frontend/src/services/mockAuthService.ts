@@ -32,3 +32,6 @@ export const mockAuthService: AuthService = {
     return findUser(sessionStorage.getItem(STORAGE_KEY)) ?? null
   },
 }
+
+/** Used only by the other mock services. */
+export const getMockSessionEmail = () => sessionStorage.getItem(STORAGE_KEY)

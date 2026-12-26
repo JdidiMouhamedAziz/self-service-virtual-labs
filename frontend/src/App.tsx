@@ -6,6 +6,7 @@ import LoginPage from './pages/auth/LoginPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
 import HistoryPage from './pages/history/HistoryPage'
 import CatalogPage from './pages/laboratories/CatalogPage'
+import CreateLabPage from './pages/laboratories/CreateLabPage'
 import LabDetailPage from './pages/laboratories/LabDetailPage'
 import MyLabsPage from './pages/laboratories/MyLabsPage'
 import NotFoundPage from './pages/NotFoundPage'
@@ -26,6 +27,7 @@ const router = createBrowserRouter([
           { index: true, element: <Navigate to="/dashboard" replace /> },
           { path: 'dashboard', element: <DashboardPage /> },
           { path: 'catalog', element: <CatalogPage /> },
+          { path: 'catalog/:templateId/create', element: <CreateLabPage /> },
           { path: 'labs', element: <MyLabsPage /> },
           { path: 'labs/:labId', element: <LabDetailPage /> },
           { path: 'history', element: <HistoryPage /> },

@@ -112,3 +112,9 @@
     padding: 2rem;
   }
 }
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: var(--color-primary);
+  --bs-nav-link-color: var(--color-primary);
+  --bs-nav-link-hover-color: var(--color-primary-hover);
+}
