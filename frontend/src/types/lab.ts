@@ -40,9 +40,23 @@ export interface CreateLabInput {
   name: string
 }
 
+export interface LabAccess {
+  /** Label and value pairs, because each lab type exposes different details. */
+  fields: { label: string; value: string }[]
+  secret: string
+}
+
+export type LabAction = 'start' | 'stop' | 'restart'
+
 export interface LabService {
   getCategories(): Promise<LabCategory[]>
   getTemplates(): Promise<LabTemplate[]>
   getQuota(): Promise<QuotaUsage>
   createLab(input: CreateLabInput): Promise<Lab>
+  getLabs(): Promise<Lab[]>
+  /** Resolves to null when the lab does not exist or belongs to someone else. */
+  getLab(id: string): Promise<Lab | null>
+  runAction(id: string, action: LabAction): Promise<Lab>
+  deleteLab(id: string, options: { keepData: boolean }): Promise<void>
+  getAccess(id: string): Promise<LabAccess>
 }

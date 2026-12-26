@@ -49,7 +49,10 @@ export default function CreateLabPage() {
         <Alert variant="success">
           <strong>{createLab.data.name}</strong> was created. This is a mock: no real environment is running.
         </Alert>
-        <Link to="/catalog">Back to the catalog</Link>
+        <div className="d-flex flex-wrap gap-3">
+          <Link to={`/labs/${createLab.data.id}`}>View this lab</Link>
+          <Link to="/catalog">Back to the catalog</Link>
+        </div>
       </>
     )
   }
