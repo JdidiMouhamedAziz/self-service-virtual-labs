@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Button, Offcanvas } from 'react-bootstrap'
 import { Outlet } from 'react-router'
 import SidebarNav from '../navigation/SidebarNav'
+import AccountMenu from './AccountMenu'
 import Brand from './Brand'
 
 export default function AppLayout() {
@@ -16,6 +17,7 @@ export default function AppLayout() {
           <Brand />
         </div>
         <SidebarNav />
+        <AccountMenu />
       </aside>
 
       <Offcanvas show={menuOpen} onHide={closeMenu} aria-labelledby="mobile-menu-title">
@@ -26,6 +28,7 @@ export default function AppLayout() {
         </Offcanvas.Header>
         <Offcanvas.Body>
           <SidebarNav onNavigate={closeMenu} />
+          <AccountMenu />
         </Offcanvas.Body>
       </Offcanvas>
 

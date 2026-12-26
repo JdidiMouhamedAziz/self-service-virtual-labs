@@ -1,5 +1,6 @@
 import { createBrowserRouter, Navigate } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
+import ProtectedRoute from './components/auth/ProtectedRoute'
 import AppLayout from './components/layout/AppLayout'
 import LoginPage from './pages/auth/LoginPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
@@ -14,18 +15,24 @@ import RouteErrorPage from './pages/RouteErrorPage'
 const router = createBrowserRouter([
   { path: '/login', element: <LoginPage />, errorElement: <RouteErrorPage /> },
   {
-    path: '/',
-    element: <AppLayout />,
+    element: <ProtectedRoute />,
     errorElement: <RouteErrorPage />,
     children: [
-      { index: true, element: <Navigate to="/dashboard" replace /> },
-      { path: 'dashboard', element: <DashboardPage /> },
-      { path: 'catalog', element: <CatalogPage /> },
-      { path: 'labs', element: <MyLabsPage /> },
-      { path: 'labs/:labId', element: <LabDetailPage /> },
-      { path: 'history', element: <HistoryPage /> },
-      { path: 'profile', element: <ProfilePage /> },
-      { path: '*', element: <NotFoundPage /> },
+      {
+        path: '/',
+        element: <AppLayout />,
+        errorElement: <RouteErrorPage />,
+        children: [
+          { index: true, element: <Navigate to="/dashboard" replace /> },
+          { path: 'dashboard', element: <DashboardPage /> },
+          { path: 'catalog', element: <CatalogPage /> },
+          { path: 'labs', element: <MyLabsPage /> },
+          { path: 'labs/:labId', element: <LabDetailPage /> },
+          { path: 'history', element: <HistoryPage /> },
+          { path: 'profile', element: <ProfilePage /> },
+          { path: '*', element: <NotFoundPage /> },
+        ],
+      },
     ],
   },
 ])
