@@ -3,6 +3,7 @@ import { RouterProvider } from 'react-router/dom'
 import ProtectedRoute from './components/auth/ProtectedRoute'
 import RequireRole from './components/auth/RequireRole'
 import AppLayout from './components/layout/AppLayout'
+import QuotasPage from './pages/admin/QuotasPage'
 import TemplatesPage from './pages/admin/TemplatesPage'
 import LoginPage from './pages/auth/LoginPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
@@ -14,7 +15,7 @@ import MyLabsPage from './pages/laboratories/MyLabsPage'
 import NotFoundPage from './pages/NotFoundPage'
 import ProfilePage from './pages/profile/ProfilePage'
 import RouteErrorPage from './pages/RouteErrorPage'
-import { catalogManagers } from './utils/permissions'
+import { catalogManagers, quotaManagers } from './utils/permissions'
 
 const router = createBrowserRouter([
   { path: '/login', element: <LoginPage />, errorElement: <RouteErrorPage /> },
@@ -38,6 +39,10 @@ const router = createBrowserRouter([
           {
             element: <RequireRole roles={catalogManagers} />,
             children: [{ path: 'admin/templates', element: <TemplatesPage /> }],
+          },
+          {
+            element: <RequireRole roles={quotaManagers} />,
+            children: [{ path: 'admin/quotas', element: <QuotasPage /> }],
           },
           { path: '*', element: <NotFoundPage /> },
         ],

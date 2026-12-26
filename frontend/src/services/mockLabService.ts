@@ -1,14 +1,17 @@
 // MOCK SERVICE: nothing is really provisioned.
-import type { Lab, LabService, QuotaUsage } from '../types/lab'
+import type { Lab, LabService } from '../types/lab'
 import { catalogManagers } from '../utils/permissions'
-import { mockCategories, mockLimits } from './mockLabData'
+import { mockCategories } from './mockLabData'
+import { computeUsage } from './mockQuotaStore'
 import { getMockSessionEmail, getMockSessionUser } from './mockAuthService'
 import { readTemplates, writeTemplates } from './mockTemplateStore'
 
 const delay = () => new Promise((resolve) => setTimeout(resolve, 500))
 const storageKey = () => `mock-labs:${getMockSessionEmail()}`
 const writeLabs = (labs: Lab[]) => sessionStorage.setItem(storageKey(), JSON.stringify(labs))
-const readLabs = (): Lab[] => JSON.parse(sessionStorage.getItem(storageKey()) ?? '[]') as Lab[]
+export const readLabsFor = (email: string | null): Lab[] =>
+  JSON.parse(sessionStorage.getItem(`mock-labs:${email}`) ?? '[]') as Lab[]
+const readLabs = () => readLabsFor(getMockSessionEmail())
 
 function findLab(id: string): Lab {
   const lab = readLabs().find((item) => item.id === id)
@@ -16,14 +19,7 @@ function findLab(id: string): Lab {
   return lab
 }
 
-function usage(labs: Lab[]): QuotaUsage {
-  return {
-    ...mockLimits,
-    usedLabs: labs.length,
-    usedCpu: labs.reduce((total, lab) => total + lab.resources.cpu, 0),
-    usedRamGb: labs.reduce((total, lab) => total + lab.resources.ramGb, 0),
-  }
-}
+const usage = (labs: Lab[]) => computeUsage(getMockSessionEmail() ?? '', labs)
 
 export const mockLabService: LabService = {
   async getCategories() {

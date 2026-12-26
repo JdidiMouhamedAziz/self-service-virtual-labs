@@ -21,8 +21,9 @@ export default function QuotaPanel({ quota }: { quota: QuotaUsage }) {
             </span>
           </div>
           <ProgressBar
-            now={used}
-            max={max}
+            // A limit of 0 means nothing is allowed: show a full bar.
+            now={max === 0 ? 1 : used}
+            max={Math.max(max, 1)}
             variant={used >= max ? 'warning' : 'primary'}
             aria-label={`${label} quota used`}
             style={{ height: '0.5rem' }}
