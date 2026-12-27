@@ -26,6 +26,10 @@ class LabCategory(models.Model):
 
 class LabTemplate(models.Model):
 
+    class Provider(models.TextChoices):
+        DOCKER = "DOCKER", "Docker"
+        PROXMOX = "PROXMOX", "Proxmox"
+
     id = models.UUIDField(
         primary_key=True,
         default=uuid.uuid4,
@@ -45,6 +49,19 @@ class LabTemplate(models.Model):
         default=dict,
         blank=True
     )
+
+    provider = models.CharField(
+        max_length=10,
+        choices=Provider.choices,
+        default=Provider.DOCKER
+    )
+
+    image_name = models.CharField(
+        max_length=255,
+        default=""
+    )
+
+    is_active = models.BooleanField(default=True)
 
     category = models.ForeignKey(
         LabCategory,
