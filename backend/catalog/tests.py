@@ -1,4 +1,4 @@
-from django.urls import reverse
+﻿from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APITestCase
 from rest_framework_simplejwt.tokens import RefreshToken
@@ -42,7 +42,7 @@ class CatalogApiTests(APITestCase):
 
     def test_login_accepts_email_and_password(self):
         response = self.client.post(
-            reverse("token_obtain_pair"),
+            reverse("login"),
             {"email": "user@example.com", "password": "test-password"},
         )
         self.assertEqual(response.status_code, status.HTTP_200_OK)
@@ -50,7 +50,7 @@ class CatalogApiTests(APITestCase):
         self.assertIn("refresh", response.data)
 
         response = self.client.post(
-            reverse("token_obtain_pair"),
+            reverse("login"),
             {"email": "user@example.com", "password": "wrong-password"},
         )
         self.assertEqual(response.status_code, status.HTTP_401_UNAUTHORIZED)
@@ -178,3 +178,4 @@ class CatalogApiTests(APITestCase):
             reverse("category-detail", args=[self.category.pk])
         )
         self.assertEqual(response.status_code, status.HTTP_409_CONFLICT)
+
