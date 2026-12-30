@@ -1,0 +1,486 @@
+[
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 1,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "e384683e0ffc42879875df5638dfe6a6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3MjE1NSwiaWF0IjoxNzk4Mjg1NzU1LCJqdGkiOiJlMzg0NjgzZTBmZmM0Mjg3OTg3NWRmNTYzOGRmZTZhNiIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.ZPaHZFpO-a4-6M3SReioK9U36Rl_g6v7wNSkz9HXJyc",
+    "created_at": "2026-12-26T11:49:15.241Z",
+    "expires_at": "2026-12-27T11:49:15Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 2,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "05d0bd0a275c4d508ebd7b7784f278b8",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3MjU2MSwiaWF0IjoxNzk4Mjg2MTYxLCJqdGkiOiIwNWQwYmQwYTI3NWM0ZDUwOGViZDdiNzc4NGYyNzhiOCIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.E-x5hlABKwKpROxxYY8EA5zOSkIyBndTaYXn1yiu7Wo",
+    "created_at": "2026-12-26T11:56:01.275Z",
+    "expires_at": "2026-12-27T11:56:01Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 3,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "7a2de3dad341422d8dd94e5a38cea75d",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3MjYwMywiaWF0IjoxNzk4Mjg2MjAzLCJqdGkiOiI3YTJkZTNkYWQzNDE0MjJkOGRkOTRlNWEzOGNlYTc1ZCIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.rrZ1_YiDfo9llBlee5KmUCW4tJH_dvkm7Hp9eFmaI7M",
+    "created_at": "2026-12-26T11:56:43.593Z",
+    "expires_at": "2026-12-27T11:56:43Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 4,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "ea0b1e8c7fad41d2b24a60f8449305b7",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3Mjc2MSwiaWF0IjoxNzk4Mjg2MzYxLCJqdGkiOiJlYTBiMWU4YzdmYWQ0MWQyYjI0YTYwZjg0NDkzMDViNyIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.tGmMkNIreTT3QOqF_jipjfwaAhLY5k0_u93eSOpgIDE",
+    "created_at": "2026-12-26T11:59:21.040Z",
+    "expires_at": "2026-12-27T11:59:21Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 5,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "8a080585ae144f3286754af02c03de76",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3MjgzOCwiaWF0IjoxNzk4Mjg2NDM4LCJqdGkiOiI4YTA4MDU4NWFlMTQ0ZjMyODY3NTRhZjAyYzAzZGU3NiIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ._iyG3OPJwcAxY9SNSyDdVpsFKaLJ5iezXm6sGeZ8JIg",
+    "created_at": "2026-12-26T12:00:38.422Z",
+    "expires_at": "2026-12-27T12:00:38Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 6,
+  "fields": {
+    "user": "c086150d-2fcc-4d41-8c97-f5b079de52b6",
+    "jti": "ab26bb933da141a4b305803b608f3236",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODM3NDAzMCwiaWF0IjoxNzk4Mjg3NjMwLCJqdGkiOiJhYjI2YmI5MzNkYTE0MWE0YjMwNTgwM2I2MDhmMzIzNiIsInVzZXJfaWQiOiJjMDg2MTUwZC0yZmNjLTRkNDEtOGM5Ny1mNWIwNzlkZTUyYjYifQ.Us1inN2dSLAQAh64jZUtvDoNa7AAP9uJQoXSakkgwv8",
+    "created_at": "2026-12-26T12:20:30.781Z",
+    "expires_at": "2026-12-27T12:20:30Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 7,
+  "fields": {
+    "user": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "jti": "8f8b098122ad4296822b888faf739192",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3NjQ1NSwiaWF0IjoxNzk4NDkwMDU1LCJqdGkiOiI4ZjhiMDk4MTIyYWQ0Mjk2ODIyYjg4OGZhZjczOTE5MiIsInVzZXJfaWQiOiIwMWYxZDk5ZC0wNDY0LTQyOTUtOTIxYy04MmQ5OWUzYzVmNDQifQ.5jAq2qKlInWlIlDCbLXhWokRJXRMR6Xz6-LioIuAoc8",
+    "created_at": "2026-12-28T20:34:15.048Z",
+    "expires_at": "2026-12-29T20:34:15Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 8,
+  "fields": {
+    "user": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "jti": "255d32fa5ebe422287dba8eb70a771f1",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3Njc4MCwiaWF0IjoxNzk4NDkwMzgwLCJqdGkiOiIyNTVkMzJmYTVlYmU0MjIyODdkYmE4ZWI3MGE3NzFmMSIsInVzZXJfaWQiOiIwMWYxZDk5ZC0wNDY0LTQyOTUtOTIxYy04MmQ5OWUzYzVmNDQifQ.Xmz0DY4INeCJElcD14iKcN9dLoiV9h50FeUjsFsL9Wk",
+    "created_at": "2026-12-28T20:39:40.730Z",
+    "expires_at": "2026-12-29T20:39:40Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 9,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "1d03e968bea54d7ca20075493e7af2c6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3NzAyNSwiaWF0IjoxNzk4NDkwNjI1LCJqdGkiOiIxZDAzZTk2OGJlYTU0ZDdjYTIwMDc1NDkzZTdhZjJjNiIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.Izcj-Th3_20ERyGLMXMn6DF0aBHinPSDmQJ21juEgGE",
+    "created_at": "2026-12-28T20:43:45.495Z",
+    "expires_at": "2026-12-29T20:43:45Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 10,
+  "fields": {
+    "user": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "jti": "615655c76dd64b9aa6496107bb45c4dc",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3NzE0MSwiaWF0IjoxNzk4NDkwNzQxLCJqdGkiOiI2MTU2NTVjNzZkZDY0YjlhYTY0OTYxMDdiYjQ1YzRkYyIsInVzZXJfaWQiOiIwMWYxZDk5ZC0wNDY0LTQyOTUtOTIxYy04MmQ5OWUzYzVmNDQifQ.03kRDXAcCTdPt7vDVPXhaU5wooFGxiU_qyTYhWSRREg",
+    "created_at": "2026-12-28T20:45:41.123Z",
+    "expires_at": "2026-12-29T20:45:41Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 11,
+  "fields": {
+    "user": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "jti": "c4f36bef3ba14a3cb9f439ca32eb5ffe",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3ODM2MSwiaWF0IjoxNzk4NDkxOTYxLCJqdGkiOiJjNGYzNmJlZjNiYTE0YTNjYjlmNDM5Y2EzMmViNWZmZSIsInVzZXJfaWQiOiIwMWYxZDk5ZC0wNDY0LTQyOTUtOTIxYy04MmQ5OWUzYzVmNDQifQ.7jaDl1-od6gFkHAnIL9V5a3g_5r6ZV4dqH1vCehVK1Y",
+    "created_at": "2026-12-28T21:06:01.859Z",
+    "expires_at": "2026-12-29T21:06:01Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 12,
+  "fields": {
+    "user": "c086150d-2fcc-4d41-8c97-f5b079de52b6",
+    "jti": "3f88dfbb18da4ac7be73044052c47a08",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3ODM5OSwiaWF0IjoxNzk4NDkxOTk5LCJqdGkiOiIzZjg4ZGZiYjE4ZGE0YWM3YmU3MzA0NDA1MmM0N2EwOCIsInVzZXJfaWQiOiJjMDg2MTUwZC0yZmNjLTRkNDEtOGM5Ny1mNWIwNzlkZTUyYjYifQ.zUjTqvdCpKR-aJdM01djCEeHj0KNmPCw0ce_39Jr4nk",
+    "created_at": "2026-12-28T21:06:39.712Z",
+    "expires_at": "2026-12-29T21:06:39Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 13,
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "jti": "129f96a6749748edb102b6de206d05aa",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3OTY4OCwiaWF0IjoxNzk4NDkzMjg4LCJqdGkiOiIxMjlmOTZhNjc0OTc0OGVkYjEwMmI2ZGUyMDZkMDVhYSIsInVzZXJfaWQiOiIwNTU0ZjRlNC1hODRkLTQ0NzQtYTYxZi02YTM1OTQzNTViNmQifQ.2YxqshwPJkjtL41xjxD0PVxChqB0OA82UsjluJJIL0Q",
+    "created_at": "2026-12-28T21:28:08.594Z",
+    "expires_at": "2026-12-29T21:28:08Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 14,
+  "fields": {
+    "user": "c086150d-2fcc-4d41-8c97-f5b079de52b6",
+    "jti": "a2805c6d731642659e317bf87ef1dbd3",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODU3OTkyMiwiaWF0IjoxNzk4NDkzNTIyLCJqdGkiOiJhMjgwNWM2ZDczMTY0MjY1OWUzMTdiZjg3ZWYxZGJkMyIsInVzZXJfaWQiOiJjMDg2MTUwZC0yZmNjLTRkNDEtOGM5Ny1mNWIwNzlkZTUyYjYifQ.6UozOzReu-9zz2TIL4CI0dpCeg6710sRM652WSSSitw",
+    "created_at": "2026-12-28T21:32:02.287Z",
+    "expires_at": "2026-12-29T21:32:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 15,
+  "fields": {
+    "user": "c086150d-2fcc-4d41-8c97-f5b079de52b6",
+    "jti": "f953caa5265e4210a1905b2515665f67",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5ODc1NTgwNSwiaWF0IjoxNzk4NjY5NDA1LCJqdGkiOiJmOTUzY2FhNTI2NWU0MjEwYTE5MDViMjUxNTY2NWY2NyIsInVzZXJfaWQiOiJjMDg2MTUwZC0yZmNjLTRkNDEtOGM5Ny1mNWIwNzlkZTUyYjYifQ.cAW3bVpy1N5ZtKNSoSWa12dFMjG87JR8_3OOVP0OuIo",
+    "created_at": "2026-12-30T22:23:25.233Z",
+    "expires_at": "2026-12-31T22:23:25Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 1,
+  "fields": {
+    "token": 1,
+    "blacklisted_at": "2026-12-26T11:50:42.646Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 2,
+  "fields": {
+    "token": 5,
+    "blacklisted_at": "2026-12-26T12:01:12.104Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$1051oFN8u4OyArQiMNHkSc$oaFAMTliSPfHAaptuVnb0tDxUOq+9OF+NcI/VnS/+LY=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "admin@test.com",
+    "role": "ADMIN",
+    "first_name": "",
+    "last_name": "",
+    "is_active": true,
+    "is_staff": false,
+    "managed_by": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$eHKoBIC1Su49BYkdRb5Ogl$jzjMJB3pToodvvmGqSv5D1kFTd1wYOC6pM0oTrs2AyU=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "student@test.com",
+    "role": "USER",
+    "first_name": "",
+    "last_name": "",
+    "is_active": true,
+    "is_staff": false,
+    "managed_by": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "3c8885db-1d23-41b3-ae43-46009f449b34",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$mzQV756Geo8wZ9tUSezoC6$E67dNtEwsQ9Jsl/J3jwQV+OVtVO6BMaFVV7fsJ3mTMM=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "newuser@test.com",
+    "role": "USER",
+    "first_name": "",
+    "last_name": "",
+    "is_active": false,
+    "is_staff": false,
+    "managed_by": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "48adfdaa-24cb-4802-8597-24903de2d216",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$EUuxB6Qr8LcuHlnjGp1aR4$UL8cAf7J+MdoBvVvmT8lsICIYFqpVyAapesHbuXeP0k=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "user2@test.com",
+    "role": "USER",
+    "first_name": "Quota",
+    "last_name": "Tester",
+    "is_active": true,
+    "is_staff": false,
+    "managed_by": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "4a46f62f-819d-4826-b374-cea030007936",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Y7kMNCLAIYz6c0hT1k7iFb$1ac7OPVhViou+Dra9UjLdSm8VcfGvvLwp2aMGzPYszQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "admin2@test.com",
+    "role": "ADMIN",
+    "first_name": "Quota",
+    "last_name": "Admin",
+    "is_active": true,
+    "is_staff": false,
+    "managed_by": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "c086150d-2fcc-4d41-8c97-f5b079de52b6",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$tFuFZYZCfHUuoPEc48TkyJ$84V6LEmupfsDIuUZqfnB4cB90j2lKEtA2Q1Qi/cDglU=",
+    "last_login": null,
+    "is_superuser": true,
+    "email": "hamahama4005@gmail.com",
+    "role": "SUPER_ADMIN",
+    "first_name": "",
+    "last_name": "",
+    "is_active": true,
+    "is_staff": true,
+    "managed_by": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "e76dc3d9-3e1c-4bc5-97e2-a1ac9d1c26b7",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$BQIvuyoUgWGpoT86mLXljb$pvX2/dl4BLngHjRj6rOp4Kc6E++Z2rf4trtTF3jxtI4=",
+    "last_login": null,
+    "is_superuser": false,
+    "email": "user@test.com",
+    "role": "USER",
+    "first_name": "",
+    "last_name": "",
+    "is_active": false,
+    "is_staff": false,
+    "managed_by": "01f1d99d-0464-4295-921c-82d99e3c5f44",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.quota",
+  "pk": "24b49937-cffb-4a1b-aaab-1447a7117d25",
+  "fields": {
+    "user": "48adfdaa-24cb-4802-8597-24903de2d216",
+    "max_labs": 3,
+    "max_cpu": 2,
+    "max_ram": 4096
+  }
+},
+{
+  "model": "accounts.quota",
+  "pk": "7de1e04f-b3a6-49e4-a9bb-c9ebb9327e2e",
+  "fields": {
+    "user": "0554f4e4-a84d-4474-a61f-6a3594355b6d",
+    "max_labs": 5,
+    "max_cpu": 3,
+    "max_ram": 6144
+  }
+},
+{
+  "model": "accounts.quota",
+  "pk": "cdb10d75-b875-4ca7-92af-fd04c31f751c",
+  "fields": {
+    "user": "4a46f62f-819d-4826-b374-cea030007936",
+    "max_labs": 10,
+    "max_cpu": 4,
+    "max_ram": 8192
+  }
+},
+{
+  "model": "accounts.rolequota",
+  "pk": "4580d287-bb91-46b8-a4d8-644ce53229fb",
+  "fields": {
+    "role": "USER",
+    "max_labs": 3,
+    "max_cpu": 2,
+    "max_ram": 4096
+  }
+},
+{
+  "model": "accounts.rolequota",
+  "pk": "7d6e7a8a-7394-4103-9e04-dfc934efc9e2",
+  "fields": {
+    "role": "SUPER_ADMIN",
+    "max_labs": 20,
+    "max_cpu": 8,
+    "max_ram": 16384
+  }
+},
+{
+  "model": "accounts.rolequota",
+  "pk": "efae987b-215e-4e0a-ad2e-14152dc5fdd9",
+  "fields": {
+    "role": "ADMIN",
+    "max_labs": 10,
+    "max_cpu": 4,
+    "max_ram": 8192
+  }
+},
+{
+  "model": "catalog.labcategory",
+  "pk": "37d861d0-4e65-493d-9550-ea236b274559",
+  "fields": {
+    "name": "DevOps",
+    "description": "Development, deployment, and infrastructure environments."
+  }
+},
+{
+  "model": "catalog.labcategory",
+  "pk": "9edb7895-f279-497e-a003-a7f04c6e84d8",
+  "fields": {
+    "name": "Programming",
+    "description": "Programming and software development environments."
+  }
+},
+{
+  "model": "catalog.labcategory",
+  "pk": "c817eb83-71f2-4feb-b8d7-9949ac8d1d4b",
+  "fields": {
+    "name": "Cybersecurity",
+    "description": "Educational cybersecurity and networking environments."
+  }
+},
+{
+  "model": "catalog.labtemplate",
+  "pk": "4d5b8d07-3b0f-4e95-9954-8312a1a8ac16",
+  "fields": {
+    "name": "Java Development",
+    "description": "Java development and learning environment.",
+    "configuration": {
+      "editor": "code-server",
+      "version": "21",
+      "language": "java"
+    },
+    "provider": "DOCKER",
+    "image_name": "eclipse-temurin:21",
+    "is_active": true,
+    "category": "9edb7895-f279-497e-a003-a7f04c6e84d8"
+  }
+},
+{
+  "model": "catalog.labtemplate",
+  "pk": "555cad48-b89a-4466-9df3-1ea22de3e22d",
+  "fields": {
+    "name": "DevOps Environment",
+    "description": "Development and deployment learning environment.",
+    "configuration": {
+      "tools": [
+        "git",
+        "docker",
+        "python"
+      ]
+    },
+    "provider": "DOCKER",
+    "image_name": "python:3.12",
+    "is_active": true,
+    "category": "37d861d0-4e65-493d-9550-ea236b274559"
+  }
+},
+{
+  "model": "catalog.labtemplate",
+  "pk": "6e0be17a-e517-4108-a2f6-da4ec512bb22",
+  "fields": {
+    "name": "Python Development",
+    "description": "Python development and learning environment.",
+    "configuration": {
+      "editor": "code-server",
+      "version": "3.12",
+      "language": "python"
+    },
+    "provider": "DOCKER",
+    "image_name": "python:3.12",
+    "is_active": true,
+    "category": "9edb7895-f279-497e-a003-a7f04c6e84d8"
+  }
+},
+{
+  "model": "catalog.labtemplate",
+  "pk": "71c4c39c-69b8-434f-b6d0-96e5c5435725",
+  "fields": {
+    "name": "Web Development",
+    "description": "HTML, CSS and JavaScript development environment.",
+    "configuration": {
+      "editor": "code-server",
+      "languages": [
+        "html",
+        "css",
+        "javascript"
+      ]
+    },
+    "provider": "DOCKER",
+    "image_name": "node:22",
+    "is_active": true,
+    "category": "9edb7895-f279-497e-a003-a7f04c6e84d8"
+  }
+},
+{
+  "model": "catalog.labtemplate",
+  "pk": "b6907bab-73b9-40ba-94df-3bee2bcfb9ba",
+  "fields": {
+    "name": "Linux Networking Lab",
+    "description": "Linux and networking fundamentals environment.",
+    "configuration": {
+      "os": "linux",
+      "topics": [
+        "linux",
+        "networking",
+        "tcp-ip"
+      ]
+    },
+    "provider": "DOCKER",
+    "image_name": "debian:12",
+    "is_active": true,
+    "category": "c817eb83-71f2-4feb-b8d7-9949ac8d1d4b"
+  }
+}
+]
